@@ -5,7 +5,7 @@
 ## main: published 1.49.3
 
 ```
-npm install
+npm ci
 npm run build   # [PARSE_ERROR] Unexpected JSX expression at dist/portal.mjs:9:56
 npm test        # SyntaxError: Unexpected token '<'
 ```
@@ -14,7 +14,7 @@ npm test        # SyntaxError: Unexpected token '<'
 
 ```
 git checkout fix
-npm install
+npm ci
 npm run build   # passes
 npm test        # passes, Portal renders into document.body
 ```
