@@ -1,0 +1,19 @@
+{
+  "name": "zag-preact-jsx-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@zag-js/preact": "1.49.3",
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@testing-library/preact": "3.2.6",
+    "happy-dom": "21.0.4",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}
